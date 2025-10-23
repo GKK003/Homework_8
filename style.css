@@ -1,0 +1,228 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #d8d8d8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.pizza_image {
+  width: 255px;
+  height: 150px;
+}
+
+.div_symbol {
+  border-radius: 100%;
+  background-color: white;
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 215px;
+  top: 13px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.group_symbol {
+  width: 6px;
+  height: 14px;
+}
+
+.container {
+  width: 900px;
+  height: 370px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.pizza {
+  width: 255px;
+  height: 370px;
+  background-color: white;
+  border-radius: 16px;
+  position: relative;
+}
+
+.main_div {
+  display: flex;
+  padding: 15px;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pizza2_div {
+  display: flex;
+  gap: 63px;
+}
+
+.tortelini2_div {
+  display: flex;
+  gap: 90px;
+}
+
+.text {
+  font-weight: 400;
+  font-size: 16px;
+  color: #081f32;
+  font-family: "DM Serif Display", serif;
+}
+
+.text_1 {
+  color: #6e798c;
+  font-size: 13px;
+  font-weight: 400;
+}
+
+.circles {
+  display: flex;
+  gap: 7px;
+}
+
+.green_circle {
+  border-radius: 100%;
+  background-color: #2ecc71;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+}
+
+.red_circle {
+  border-radius: 100%;
+  background-color: #f8593b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+}
+
+.orange_circle {
+  border-radius: 100%;
+  background-color: #ffc22b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 18px;
+  height: 18px;
+}
+
+.fire_image {
+  width: 9px;
+  height: 10px;
+}
+
+.wheat_image {
+  width: 9px;
+  height: 10px;
+}
+
+.leaf_image {
+  width: 9px;
+  height: 10px;
+}
+
+.spans {
+  display: flex;
+  justify-content: center;
+  gap: 39px;
+  padding-top: 8px;
+}
+
+.text_2 {
+  color: #a5adbb;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: "Open Sans";
+}
+
+.price_div {
+  display: flex;
+  padding-top: 12px;
+  gap: 10px;
+}
+
+.price {
+  color: #081f32;
+  font-size: 19px;
+  font-weight: 400;
+  font-family: "DM Serif Display", serif;
+}
+
+.old_price {
+  color: #f8593b;
+  font-family: "DM Serif Display", serif;
+  font-size: 16px;
+  font-weight: 400;
+  padding-top: 2.5px;
+  text-decoration: line-through;
+}
+
+.last_div {
+  display: flex;
+  gap: 35px;
+}
+
+.button_div {
+  padding-top: 12px;
+}
+
+button {
+  background-color: #2ecc71;
+  width: 80px;
+  height: 30px;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  font-weight: 700;
+  font-family: "Open Sans";
+  font-size: 10px;
+  letter-spacing: 3px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.tortelini {
+  width: 255px;
+  height: 370px;
+  background-color: white;
+  border-radius: 16px;
+}
+
+.tortelini {
+  position: relative;
+}
+
+.tortelini_image {
+  width: 255px;
+  height: 150px;
+}
+
+.cake {
+  position: relative;
+}
+
+.cake2_div {
+  display: flex;
+  gap: 86px;
+}
+
+.cake_image {
+  width: 255px;
+  height: 150px;
+}
+
+.cake {
+  width: 255px;
+  height: 370px;
+  background-color: white;
+  border-radius: 16px;
+}
